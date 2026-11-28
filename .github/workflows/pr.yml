@@ -8,6 +8,7 @@ on:
       - "Dockerfile"
       - "hashMovies.py"
       - "VERSION"
+      - ".github/**"
 
 permissions:
   contents: write # commit the VERSION bump back to the PR branch
